@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#092b50"><title>PtitBoy's Christmas Games</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="snow" aria-hidden="true"></div>
+<header><div class="brand">❄️ <span>PTITBOY'S</span> <b>CHRISTMAS GAMES</b> 🎄</div><div class="top-actions"><button id="musicBtn" class="small">🎵 Musique : ON</button><button id="soundBtn" class="small">🔊 Sons : ON</button></div></header>
+<main>
+<section id="home" class="screen active">
+  <div class="hero"><p class="eyebrow">ÉDITION HIVERNALE</p><h1>Bienvenue au<br><em>village de Noël !</em></h1><p>Trois mini-jeux, des défis et des flocons à collectionner.</p>
+  <div class="menu-grid">
+    <button class="game-card" data-game="snake"><span class="emoji">🐻‍❄️</span><strong>Yéti Snake</strong><small>18 × 18 · Mange les boules de neige</small></button>
+    <button class="game-card" data-game="smash"><span class="emoji">🔨</span><strong>Snow Smash</strong><small>Réflexes · 3 vies · Jusqu'à 80 de vitesse</small></button>
+    <button class="game-card" data-game="runner"><span class="emoji">🏃</span><strong>Snow Runner</strong><small>3 voies · Saute · Glisse · Ramasse</small></button>
+  </div>
+  <div class="menu-bottom"><button id="leaderBtn" class="secondary">🏆 Classements</button><button id="helpBtn" class="secondary">❔ Comment jouer</button></div></div>
+</section>
+<section id="game" class="screen">
+ <div class="game-head"><button id="backBtn" class="secondary">← Menu</button><h2 id="gameTitle">Jeu</h2><div class="stats" id="stats">Score : 0</div></div>
+ <div class="game-panel"><canvas id="board" width="540" height="540"></canvas><div id="overlay" class="overlay"><h2 id="overlayTitle">Prêt ?</h2><p id="overlayText">Lance ta partie !</p><button id="startBtn" class="primary">Jouer</button></div></div>
+ <div class="game-controls"><button id="pauseBtn" class="secondary">⏸ Pause</button><span id="pauseInfo">Pause maximale : 3 min</span><div id="touchPad" class="touchpad"><button data-dir="up">▲</button><div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div></div></div>
+ <p class="hint" id="gameHint">Utilise les flèches du clavier ou les commandes tactiles.</p>
+</section>
+<section id="leaderboard" class="screen">
+ <div class="section-head"><button id="leaderBack" class="secondary">← Menu</button><h2>🏆 Classements</h2></div>
+ <div class="leader-grid"><article><h3>🐻‍❄️ Yéti Snake</h3><ol id="snakeScores"></ol></article><article><h3>🔨 Snow Smash</h3><ol id="smashScores"></ol></article><article><h3>🏃 Snow Runner</h3><ol id="runnerScores"></ol></article><article><h3>❄️ Flocons récoltés</h3><ol id="flakeScores"></ol></article></div>
+ <p class="hint">Prototype : les scores sont enregistrés sur cet appareil. La synchronisation entre joueurs sera ajoutée avec le serveur Discord.</p>
+</section>
+<section id="help" class="screen">
+ <button id="helpBack" class="secondary">← Menu</button><h2>Comment jouer ?</h2><div class="helpbox"><p><b>Yéti Snake :</b> dirige le Yéti, mange les boules blanches et évite de te mordre.</p><p><b>Snow Smash :</b> touche les cibles vertes. Évite les rouges : tu as 3 vies.</p><p><b>Snow Runner :</b> change de voie, saute ou glisse pour éviter les obstacles et récolter les flocons.</p><p><b>Commandes :</b> clavier avec les flèches, Espace pour sauter/glisser selon le jeu. Sur mobile, utilise les boutons ou glisse sur le plateau.</p><p><b>Pause :</b> maximum 3 minutes par partie. La partie reprend automatiquement à la fin du délai.</p></div>
+</section>
+</main><footer>❄️ Un petit royaume d'hiver imaginé pour jouer ensemble ❄️</footer>
+<script src="app.js"></script>
+</body></html>
